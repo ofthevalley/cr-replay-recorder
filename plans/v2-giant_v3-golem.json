@@ -1,0 +1,560 @@
+{
+ "slug": "v2-giant_v3-golem",
+ "game": "golemsmash-v3@5~golemsmash-v2@20#b21t18_0/g1",
+ "run": "eval2",
+ "seed": 330057378,
+ "sides": [
+  {
+   "bot": "golemsmash-v2",
+   "name": "GolemSmash v2",
+   "deck": "Giant",
+   "cards": [
+    26000007,
+    26000043,
+    26000003,
+    26000018,
+    27000007,
+    28000001,
+    28000002,
+    28000016
+   ],
+   "rows": [
+    "Witch",
+    "AngryBarbarians",
+    "Giant",
+    "MiniPekka",
+    "Elixir Collector",
+    "Arrows",
+    "Rage",
+    "Heal"
+   ],
+   "forms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    26000043,
+    26000007,
+    28000016,
+    28000002
+   ],
+   "queue": [
+    28000001,
+    26000018,
+    27000007,
+    26000003
+   ]
+  },
+  {
+   "bot": "golemsmash-v3",
+   "name": "GolemSmash v3",
+   "deck": "Golem",
+   "cards": [
+    26000037,
+    26000012,
+    26000048,
+    28000024,
+    26000009,
+    26000032,
+    26000069,
+    28000008
+   ],
+   "rows": [
+    "InfernoDragon",
+    "SkeletonArmy",
+    "DarkWitch",
+    "GoblinCurse",
+    "Golem",
+    "Miner",
+    "SkeletonKing",
+    "Zap"
+   ],
+   "forms": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    26000012,
+    26000069,
+    26000009,
+    26000048
+   ],
+   "queue": [
+    26000032,
+    28000024,
+    26000037,
+    28000008
+   ]
+  }
+ ],
+ "plays": [
+  {
+   "owner": 1,
+   "given": 165,
+   "tick": 186,
+   "kind": "card",
+   "card": 26000012,
+   "name": "SkeletonArmy",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 165,
+   "tick": 186,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 8499,
+   "y": 500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 260,
+   "tick": 281,
+   "kind": "card",
+   "card": 28000002,
+   "name": "Rage",
+   "x": 3500,
+   "y": 9500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 395,
+   "tick": 416,
+   "kind": "card",
+   "card": 26000009,
+   "name": "Golem",
+   "x": 8499,
+   "y": 31499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 395,
+   "tick": 416,
+   "kind": "card",
+   "card": 26000007,
+   "name": "Witch",
+   "x": 8499,
+   "y": 500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 645,
+   "tick": 666,
+   "kind": "card",
+   "card": 26000043,
+   "name": "AngryBarbarians",
+   "x": 3499,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 655,
+   "tick": 676,
+   "kind": "card",
+   "card": 26000048,
+   "name": "DarkWitch",
+   "x": 8499,
+   "y": 31499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 735,
+   "tick": 756,
+   "kind": "card",
+   "card": 28000024,
+   "name": "GoblinCurse",
+   "x": 3500,
+   "y": 17500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 840,
+   "tick": 861,
+   "kind": "card",
+   "card": 28000001,
+   "name": "Arrows",
+   "x": 3500,
+   "y": 18500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 920,
+   "tick": 941,
+   "kind": "card",
+   "card": 26000069,
+   "name": "SkeletonKing",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1000,
+   "tick": 1021,
+   "kind": "card",
+   "card": 26000018,
+   "name": "MiniPekka",
+   "x": 8499,
+   "y": 10500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1025,
+   "tick": 1046,
+   "kind": "card",
+   "card": 28000002,
+   "name": "Rage",
+   "x": 5500,
+   "y": 12500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1040,
+   "tick": 1061,
+   "kind": "ability",
+   "champion": "SkeletonKing"
+  },
+  {
+   "owner": 0,
+   "given": 1050,
+   "tick": 1071,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 7499,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1150,
+   "tick": 1171,
+   "kind": "card",
+   "card": 26000012,
+   "name": "SkeletonArmy",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1560,
+   "tick": 1581,
+   "kind": "card",
+   "card": 27000007,
+   "name": "Elixir Collector",
+   "x": 16500,
+   "y": 2500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1610,
+   "tick": 1631,
+   "kind": "card",
+   "card": 26000032,
+   "name": "Miner",
+   "x": 17500,
+   "y": 4500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1615,
+   "tick": 1636,
+   "kind": "card",
+   "card": 26000037,
+   "name": "InfernoDragon",
+   "x": 16500,
+   "y": 17500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1670,
+   "tick": 1691,
+   "kind": "card",
+   "card": 26000007,
+   "name": "Witch",
+   "x": 14500,
+   "y": 1500,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 1910,
+   "tick": 1931,
+   "kind": "card",
+   "card": 26000003,
+   "name": "Giant",
+   "x": 14500,
+   "y": 14500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 1,
+   "given": 2005,
+   "tick": 2026,
+   "kind": "card",
+   "card": 26000048,
+   "name": "DarkWitch",
+   "x": 17500,
+   "y": 30499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2025,
+   "tick": 2046,
+   "kind": "card",
+   "card": 28000024,
+   "name": "GoblinCurse",
+   "x": 14500,
+   "y": 19500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2105,
+   "tick": 2126,
+   "kind": "card",
+   "card": 26000069,
+   "name": "SkeletonKing",
+   "x": 12500,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2110,
+   "tick": 2131,
+   "kind": "card",
+   "card": 26000018,
+   "name": "MiniPekka",
+   "x": 14500,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2205,
+   "tick": 2226,
+   "kind": "card",
+   "card": 28000002,
+   "name": "Rage",
+   "x": 14500,
+   "y": 18500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2240,
+   "tick": 2261,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 14500,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2505,
+   "tick": 2526,
+   "kind": "card",
+   "card": 26000032,
+   "name": "Miner",
+   "x": 8500,
+   "y": 31500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2515,
+   "tick": 2536,
+   "kind": "card",
+   "card": 26000007,
+   "name": "Witch",
+   "x": 9500,
+   "y": 500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2585,
+   "tick": 2606,
+   "kind": "card",
+   "card": 26000037,
+   "name": "InfernoDragon",
+   "x": 9500,
+   "y": 31500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2655,
+   "tick": 2676,
+   "kind": "card",
+   "card": 26000003,
+   "name": "Giant",
+   "x": 14500,
+   "y": 14500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 1,
+   "given": 2700,
+   "tick": 2721,
+   "kind": "card",
+   "card": 26000048,
+   "name": "DarkWitch",
+   "x": 17500,
+   "y": 30499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2705,
+   "tick": 2726,
+   "kind": "card",
+   "card": 26000043,
+   "name": "AngryBarbarians",
+   "x": 14500,
+   "y": 14500,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 1,
+   "given": 2745,
+   "tick": 2766,
+   "kind": "card",
+   "card": 28000024,
+   "name": "GoblinCurse",
+   "x": 13500,
+   "y": 17500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2760,
+   "tick": 2781,
+   "kind": "card",
+   "card": 26000012,
+   "name": "SkeletonArmy",
+   "x": 7499,
+   "y": 20499,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 2795,
+   "tick": 2816,
+   "kind": "card",
+   "card": 28000001,
+   "name": "Arrows",
+   "x": 8500,
+   "y": 20500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2815,
+   "tick": 2836,
+   "kind": "card",
+   "card": 26000069,
+   "name": "SkeletonKing",
+   "x": 14500,
+   "y": 15499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2850,
+   "tick": 2871,
+   "kind": "card",
+   "card": 28000002,
+   "name": "Rage",
+   "x": 13500,
+   "y": 18500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2880,
+   "tick": 2901,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 14500,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2890,
+   "tick": 2911,
+   "kind": "card",
+   "card": 28000008,
+   "name": "Zap",
+   "x": 13500,
+   "y": 16500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3100,
+   "tick": 3121,
+   "kind": "card",
+   "card": 26000032,
+   "name": "Miner",
+   "x": 9500,
+   "y": 500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3110,
+   "tick": 3131,
+   "kind": "card",
+   "card": 26000037,
+   "name": "InfernoDragon",
+   "x": 8500,
+   "y": 11500,
+   "form": "EvoForm"
+  }
+ ],
+ "end": 3297,
+ "crowns": [
+  0,
+  3
+ ],
+ "hashes_ok": true,
+ "bad": []
+}

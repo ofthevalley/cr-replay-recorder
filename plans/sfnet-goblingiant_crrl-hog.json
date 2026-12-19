@@ -1,0 +1,765 @@
+{
+ "slug": "sfnet-goblingiant_crrl-hog",
+ "game": "sfnet@17~crrl-ppo-724m@4#b3t103_0/g0",
+ "run": "eval1",
+ "seed": 1983341917,
+ "sides": [
+  {
+   "bot": "sfnet",
+   "name": "SF-Net",
+   "deck": "Goblin Giant",
+   "cards": [
+    26000060,
+    28000008,
+    26000018,
+    26000027,
+    26000042,
+    28000016,
+    28000002,
+    26000033
+   ],
+   "rows": [
+    "GoblinGiant",
+    "Zap",
+    "MiniPekka",
+    "DarkPrince",
+    "ElectroWizard",
+    "Heal",
+    "Rage",
+    "ZapMachine"
+   ],
+   "forms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    28000002,
+    26000033,
+    26000027,
+    28000016
+   ],
+   "queue": [
+    26000018,
+    26000042,
+    28000008,
+    26000060
+   ]
+  },
+  {
+   "bot": "crrl-ppo-724m",
+   "name": "cr-rl PPO",
+   "deck": "Hog Rider",
+   "cards": [
+    27000000,
+    26000010,
+    26000014,
+    28000000,
+    26000021,
+    26000038,
+    26000030,
+    28000011
+   ],
+   "rows": [
+    "Cannon",
+    "Skeletons",
+    "Musketeer",
+    "Fireball",
+    "HogRider",
+    "IceGolemite",
+    "IceSpirits",
+    "Log"
+   ],
+   "forms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    26000021,
+    26000010,
+    26000014,
+    27000000
+   ],
+   "queue": [
+    28000011,
+    26000030,
+    28000000,
+    26000038
+   ]
+  }
+ ],
+ "plays": [
+  {
+   "owner": 0,
+   "given": 195,
+   "tick": 216,
+   "kind": "card",
+   "card": 28000002,
+   "name": "Rage",
+   "x": 14500,
+   "y": 28500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 200,
+   "tick": 221,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 8499,
+   "y": 25499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 275,
+   "tick": 296,
+   "kind": "card",
+   "card": 26000014,
+   "name": "Musketeer",
+   "x": 9500,
+   "y": 31499,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 0,
+   "given": 335,
+   "tick": 356,
+   "kind": "card",
+   "card": 26000033,
+   "name": "ZapMachine",
+   "x": 10500,
+   "y": 500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 375,
+   "tick": 396,
+   "kind": "card",
+   "card": 26000021,
+   "name": "HogRider",
+   "x": 2499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 395,
+   "tick": 416,
+   "kind": "card",
+   "card": 26000030,
+   "name": "IceSpirits",
+   "x": 2499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 415,
+   "tick": 436,
+   "kind": "card",
+   "card": 26000027,
+   "name": "DarkPrince",
+   "x": 3499,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 465,
+   "tick": 486,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 2499,
+   "y": 12500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 645,
+   "tick": 666,
+   "kind": "card",
+   "card": 27000000,
+   "name": "Cannon",
+   "x": 8500,
+   "y": 22500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 755,
+   "tick": 776,
+   "kind": "card",
+   "card": 26000060,
+   "name": "GoblinGiant",
+   "x": 14500,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 785,
+   "tick": 806,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 13500,
+   "y": 18499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 820,
+   "tick": 841,
+   "kind": "card",
+   "card": 26000014,
+   "name": "Musketeer",
+   "x": 10500,
+   "y": 23499,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 1,
+   "given": 850,
+   "tick": 871,
+   "kind": "card",
+   "card": 26000038,
+   "name": "IceGolemite",
+   "x": 13500,
+   "y": 18499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 875,
+   "tick": 896,
+   "kind": "card",
+   "card": 26000030,
+   "name": "IceSpirits",
+   "x": 17500,
+   "y": 20499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1005,
+   "tick": 1026,
+   "kind": "card",
+   "card": 26000018,
+   "name": "MiniPekka",
+   "x": 14500,
+   "y": 14500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 1,
+   "given": 1130,
+   "tick": 1151,
+   "kind": "card",
+   "card": 27000000,
+   "name": "Cannon",
+   "x": 10500,
+   "y": 18500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1260,
+   "tick": 1281,
+   "kind": "card",
+   "card": 26000021,
+   "name": "HogRider",
+   "x": 1499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1315,
+   "tick": 1336,
+   "kind": "card",
+   "card": 26000042,
+   "name": "ElectroWizard",
+   "x": 2499,
+   "y": 12500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1340,
+   "tick": 1361,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 1499,
+   "y": 17499,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 1425,
+   "tick": 1446,
+   "kind": "card",
+   "card": 28000008,
+   "name": "Zap",
+   "x": 15500,
+   "y": 13500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1540,
+   "tick": 1561,
+   "kind": "card",
+   "card": 26000038,
+   "name": "IceGolemite",
+   "x": 3499,
+   "y": 19499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1855,
+   "tick": 1876,
+   "kind": "card",
+   "card": 26000033,
+   "name": "ZapMachine",
+   "x": 9500,
+   "y": 500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1895,
+   "tick": 1916,
+   "kind": "card",
+   "card": 26000030,
+   "name": "IceSpirits",
+   "x": 5499,
+   "y": 20499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2015,
+   "tick": 2036,
+   "kind": "card",
+   "card": 27000000,
+   "name": "Cannon",
+   "x": 9500,
+   "y": 22500,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 1,
+   "given": 2070,
+   "tick": 2091,
+   "kind": "card",
+   "card": 26000021,
+   "name": "HogRider",
+   "x": 1499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2135,
+   "tick": 2156,
+   "kind": "card",
+   "card": 26000060,
+   "name": "GoblinGiant",
+   "x": 16500,
+   "y": 11500,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 1,
+   "given": 2210,
+   "tick": 2231,
+   "kind": "card",
+   "card": 26000014,
+   "name": "Musketeer",
+   "x": 16500,
+   "y": 24499,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 0,
+   "given": 2225,
+   "tick": 2246,
+   "kind": "card",
+   "card": 26000018,
+   "name": "MiniPekka",
+   "x": 2499,
+   "y": 8500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 1,
+   "given": 2240,
+   "tick": 2261,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 14500,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2275,
+   "tick": 2296,
+   "kind": "card",
+   "card": 26000030,
+   "name": "IceSpirits",
+   "x": 11500,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2320,
+   "tick": 2341,
+   "kind": "card",
+   "card": 26000038,
+   "name": "IceGolemite",
+   "x": 9500,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2325,
+   "tick": 2346,
+   "kind": "card",
+   "card": 28000002,
+   "name": "Rage",
+   "x": 13500,
+   "y": 21500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2385,
+   "tick": 2406,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 16500,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2415,
+   "tick": 2436,
+   "kind": "card",
+   "card": 28000011,
+   "name": "Log",
+   "x": 3500,
+   "y": 24500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2425,
+   "tick": 2446,
+   "kind": "ability",
+   "champion": "MiniPekkaHero"
+  },
+  {
+   "owner": 1,
+   "given": 2500,
+   "tick": 2521,
+   "kind": "card",
+   "card": 27000000,
+   "name": "Cannon",
+   "x": 9500,
+   "y": 21500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2530,
+   "tick": 2551,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 3499,
+   "y": 23499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2645,
+   "tick": 2666,
+   "kind": "card",
+   "card": 26000021,
+   "name": "HogRider",
+   "x": 1499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2665,
+   "tick": 2686,
+   "kind": "card",
+   "card": 26000033,
+   "name": "ZapMachine",
+   "x": 499,
+   "y": 1500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2855,
+   "tick": 2876,
+   "kind": "card",
+   "card": 26000060,
+   "name": "GoblinGiant",
+   "x": 9500,
+   "y": 20500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2880,
+   "tick": 2901,
+   "kind": "card",
+   "card": 26000014,
+   "name": "Musketeer",
+   "x": 9500,
+   "y": 31499,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 0,
+   "given": 2885,
+   "tick": 2906,
+   "kind": "card",
+   "card": 26000042,
+   "name": "ElectroWizard",
+   "x": 9500,
+   "y": 20500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2890,
+   "tick": 2911,
+   "kind": "card",
+   "card": 26000030,
+   "name": "IceSpirits",
+   "x": 9500,
+   "y": 24499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2920,
+   "tick": 2941,
+   "kind": "card",
+   "card": 27000000,
+   "name": "Cannon",
+   "x": 5500,
+   "y": 26500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2955,
+   "tick": 2976,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 8499,
+   "y": 24499,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 2985,
+   "tick": 3006,
+   "kind": "card",
+   "card": 28000002,
+   "name": "Rage",
+   "x": 8500,
+   "y": 25500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3025,
+   "tick": 3046,
+   "kind": "card",
+   "card": 26000038,
+   "name": "IceGolemite",
+   "x": 8499,
+   "y": 23499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3075,
+   "tick": 3096,
+   "kind": "card",
+   "card": 26000021,
+   "name": "HogRider",
+   "x": 1499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 3115,
+   "tick": 3136,
+   "kind": "card",
+   "card": 26000018,
+   "name": "MiniPekka",
+   "x": 2499,
+   "y": 11500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 0,
+   "given": 3215,
+   "tick": 3236,
+   "kind": "card",
+   "card": 26000033,
+   "name": "ZapMachine",
+   "x": 17500,
+   "y": 1500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3230,
+   "tick": 3251,
+   "kind": "card",
+   "card": 26000014,
+   "name": "Musketeer",
+   "x": 10500,
+   "y": 24499,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 1,
+   "given": 3260,
+   "tick": 3281,
+   "kind": "card",
+   "card": 26000030,
+   "name": "IceSpirits",
+   "x": 8499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3365,
+   "tick": 3386,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 9500,
+   "y": 25499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 3385,
+   "tick": 3406,
+   "kind": "card",
+   "card": 26000060,
+   "name": "GoblinGiant",
+   "x": 16500,
+   "y": 10500,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 1,
+   "given": 3425,
+   "tick": 3446,
+   "kind": "card",
+   "card": 26000038,
+   "name": "IceGolemite",
+   "x": 8499,
+   "y": 23499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3465,
+   "tick": 3486,
+   "kind": "card",
+   "card": 27000000,
+   "name": "Cannon",
+   "x": 11500,
+   "y": 24500,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 3465,
+   "tick": 3486,
+   "kind": "ability",
+   "champion": "MiniPekkaHero"
+  },
+  {
+   "owner": 1,
+   "given": 3500,
+   "tick": 3521,
+   "kind": "card",
+   "card": 26000021,
+   "name": "HogRider",
+   "x": 1499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3525,
+   "tick": 3546,
+   "kind": "card",
+   "card": 26000030,
+   "name": "IceSpirits",
+   "x": 6499,
+   "y": 22499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3570,
+   "tick": 3591,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 3499,
+   "y": 18499,
+   "form": "BasicForm"
+  }
+ ],
+ "end": 3681,
+ "crowns": [
+  2,
+  0
+ ],
+ "hashes_ok": true,
+ "bad": []
+}

@@ -1,0 +1,520 @@
+{
+ "slug": "crrl-drill_v3-golem",
+ "game": "golemsmash-v3@5~crrl-ppo-724m@9#b21t14_0/g1",
+ "run": "eval2",
+ "seed": 914474989,
+ "sides": [
+  {
+   "bot": "crrl-ppo-724m",
+   "name": "cr-rl PPO",
+   "deck": "Goblin Drill",
+   "cards": [
+    27000013,
+    28000017,
+    26000000,
+    26000031,
+    26000095,
+    28000009,
+    26000010,
+    27000006
+   ],
+   "rows": [
+    "GoblinDrill",
+    "Snowball",
+    "Knight",
+    "FireSpirits",
+    "GoblinDemolisher",
+    "Poison",
+    "Skeletons",
+    "Tesla"
+   ],
+   "forms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    26000095,
+    28000009,
+    27000006,
+    26000031
+   ],
+   "queue": [
+    28000017,
+    26000000,
+    27000013,
+    26000010
+   ]
+  },
+  {
+   "bot": "golemsmash-v3",
+   "name": "GolemSmash v3",
+   "deck": "Golem",
+   "cards": [
+    26000037,
+    26000012,
+    26000048,
+    28000024,
+    26000009,
+    26000032,
+    26000069,
+    28000008
+   ],
+   "rows": [
+    "InfernoDragon",
+    "SkeletonArmy",
+    "DarkWitch",
+    "GoblinCurse",
+    "Golem",
+    "Miner",
+    "SkeletonKing",
+    "Zap"
+   ],
+   "forms": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    26000012,
+    26000069,
+    28000024,
+    26000048
+   ],
+   "queue": [
+    26000009,
+    26000037,
+    26000032,
+    28000008
+   ]
+  }
+ ],
+ "plays": [
+  {
+   "owner": 1,
+   "given": 165,
+   "tick": 186,
+   "kind": "card",
+   "card": 26000012,
+   "name": "SkeletonArmy",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 195,
+   "tick": 216,
+   "kind": "card",
+   "card": 26000031,
+   "name": "FireSpirits",
+   "x": 8499,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 230,
+   "tick": 251,
+   "kind": "card",
+   "card": 26000095,
+   "name": "GoblinDemolisher",
+   "x": 8499,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 365,
+   "tick": 386,
+   "kind": "card",
+   "card": 26000009,
+   "name": "Golem",
+   "x": 9500,
+   "y": 31499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 390,
+   "tick": 411,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 3499,
+   "y": 14500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 0,
+   "given": 420,
+   "tick": 441,
+   "kind": "card",
+   "card": 27000013,
+   "name": "GoblinDrill",
+   "x": 3000,
+   "y": 23000,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 530,
+   "tick": 551,
+   "kind": "card",
+   "card": 26000069,
+   "name": "SkeletonKing",
+   "x": 2499,
+   "y": 18499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 565,
+   "tick": 586,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 2499,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 735,
+   "tick": 756,
+   "kind": "card",
+   "card": 26000048,
+   "name": "DarkWitch",
+   "x": 17500,
+   "y": 23499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 765,
+   "tick": 786,
+   "kind": "card",
+   "card": 27000006,
+   "name": "Tesla",
+   "x": 9000,
+   "y": 10000,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 840,
+   "tick": 861,
+   "kind": "card",
+   "card": 26000031,
+   "name": "FireSpirits",
+   "x": 10500,
+   "y": 12500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 890,
+   "tick": 911,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 11500,
+   "y": 10500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 0,
+   "given": 960,
+   "tick": 981,
+   "kind": "card",
+   "card": 28000017,
+   "name": "Snowball",
+   "x": 12500,
+   "y": 11500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 960,
+   "tick": 981,
+   "kind": "card",
+   "card": 26000037,
+   "name": "InfernoDragon",
+   "x": 16500,
+   "y": 17500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1050,
+   "tick": 1071,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 10500,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1125,
+   "tick": 1146,
+   "kind": "card",
+   "card": 26000012,
+   "name": "SkeletonArmy",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1240,
+   "tick": 1261,
+   "kind": "card",
+   "card": 26000095,
+   "name": "GoblinDemolisher",
+   "x": 4499,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1320,
+   "tick": 1341,
+   "kind": "card",
+   "card": 26000032,
+   "name": "Miner",
+   "x": 3500,
+   "y": 4500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1795,
+   "tick": 1816,
+   "kind": "card",
+   "card": 27000013,
+   "name": "GoblinDrill",
+   "x": 14000,
+   "y": 23000,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1815,
+   "tick": 1836,
+   "kind": "card",
+   "card": 26000009,
+   "name": "Golem",
+   "x": 8499,
+   "y": 31499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1845,
+   "tick": 1866,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 8499,
+   "y": 20500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 0,
+   "given": 1875,
+   "tick": 1896,
+   "kind": "card",
+   "card": 26000031,
+   "name": "FireSpirits",
+   "x": 8499,
+   "y": 19500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1970,
+   "tick": 1991,
+   "kind": "card",
+   "card": 26000069,
+   "name": "SkeletonKing",
+   "x": 15500,
+   "y": 23499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2190,
+   "tick": 2211,
+   "kind": "card",
+   "card": 27000006,
+   "name": "Tesla",
+   "x": 8000,
+   "y": 9000,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2225,
+   "tick": 2246,
+   "kind": "card",
+   "card": 26000048,
+   "name": "DarkWitch",
+   "x": 1499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2240,
+   "tick": 2261,
+   "kind": "card",
+   "card": 26000095,
+   "name": "GoblinDemolisher",
+   "x": 8499,
+   "y": 6500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2275,
+   "tick": 2296,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 8499,
+   "y": 13500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2355,
+   "tick": 2376,
+   "kind": "card",
+   "card": 28000017,
+   "name": "Snowball",
+   "x": 5500,
+   "y": 11500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2360,
+   "tick": 2381,
+   "kind": "card",
+   "card": 26000012,
+   "name": "SkeletonArmy",
+   "x": 9500,
+   "y": 11499,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 2385,
+   "tick": 2406,
+   "kind": "card",
+   "card": 26000031,
+   "name": "FireSpirits",
+   "x": 9500,
+   "y": 12500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2495,
+   "tick": 2516,
+   "kind": "card",
+   "card": 26000037,
+   "name": "InfernoDragon",
+   "x": 9500,
+   "y": 11500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2505,
+   "tick": 2526,
+   "kind": "card",
+   "card": 28000009,
+   "name": "Poison",
+   "x": 5500,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2635,
+   "tick": 2656,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 7499,
+   "y": 6500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 1,
+   "given": 2655,
+   "tick": 2676,
+   "kind": "card",
+   "card": 26000032,
+   "name": "Miner",
+   "x": 8500,
+   "y": 500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2695,
+   "tick": 2716,
+   "kind": "card",
+   "card": 26000069,
+   "name": "SkeletonKing",
+   "x": 8499,
+   "y": 11499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2725,
+   "tick": 2746,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 10500,
+   "y": 10500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2750,
+   "tick": 2771,
+   "kind": "card",
+   "card": 28000017,
+   "name": "Snowball",
+   "x": 8500,
+   "y": 7500,
+   "form": "EvoForm"
+  }
+ ],
+ "end": 2847,
+ "crowns": [
+  1,
+  3
+ ],
+ "hashes_ok": true,
+ "bad": []
+}

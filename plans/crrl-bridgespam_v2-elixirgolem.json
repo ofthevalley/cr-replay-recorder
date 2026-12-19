@@ -1,0 +1,527 @@
+{
+ "slug": "crrl-bridgespam_v2-elixirgolem",
+ "game": "golemsmash-v2@10~crrl-ppo-724m@2#b4t182_0/g1",
+ "run": "eval1",
+ "seed": 876087171,
+ "sides": [
+  {
+   "bot": "crrl-ppo-724m",
+   "name": "cr-rl PPO",
+   "deck": "Bridge Spam",
+   "cards": [
+    26000036,
+    26000035,
+    26000034,
+    28000001,
+    26000046,
+    26000020,
+    26000052,
+    26000083
+   ],
+   "rows": [
+    "BattleRam",
+    "RageBarbarian",
+    "Bowler",
+    "Arrows",
+    "Assassin",
+    "GiantSkeleton",
+    "MiniSparkys",
+    "WitchMother"
+   ],
+   "forms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    26000035,
+    26000046,
+    26000036,
+    26000083
+   ],
+   "queue": [
+    26000034,
+    26000020,
+    26000052,
+    28000001
+   ]
+  },
+  {
+   "bot": "golemsmash-v2",
+   "name": "GolemSmash v2",
+   "deck": "Elixir Golem",
+   "cards": [
+    26000012,
+    26000007,
+    28000001,
+    26000048,
+    26000067,
+    28000024,
+    28000007,
+    26000069
+   ],
+   "rows": [
+    "SkeletonArmy",
+    "Witch",
+    "Arrows",
+    "DarkWitch",
+    "ElixirGolem",
+    "GoblinCurse",
+    "Lightning",
+    "SkeletonKing"
+   ],
+   "forms": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    28000001,
+    26000069,
+    26000007,
+    26000012
+   ],
+   "queue": [
+    26000067,
+    28000007,
+    26000048,
+    28000024
+   ]
+  }
+ ],
+ "plays": [
+  {
+   "owner": 1,
+   "given": 165,
+   "tick": 186,
+   "kind": "card",
+   "card": 26000012,
+   "name": "SkeletonArmy",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 190,
+   "tick": 211,
+   "kind": "card",
+   "card": 26000083,
+   "name": "WitchMother",
+   "x": 8499,
+   "y": 10500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 330,
+   "tick": 351,
+   "kind": "card",
+   "card": 26000007,
+   "name": "Witch",
+   "x": 3499,
+   "y": 27499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 375,
+   "tick": 396,
+   "kind": "card",
+   "card": 26000036,
+   "name": "BattleRam",
+   "x": 15500,
+   "y": 13500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 415,
+   "tick": 436,
+   "kind": "card",
+   "card": 26000069,
+   "name": "SkeletonKing",
+   "x": 15500,
+   "y": 19499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 670,
+   "tick": 691,
+   "kind": "card",
+   "card": 26000034,
+   "name": "Bowler",
+   "x": 10500,
+   "y": 6500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 1,
+   "given": 780,
+   "tick": 801,
+   "kind": "card",
+   "card": 26000067,
+   "name": "ElixirGolem",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 805,
+   "tick": 826,
+   "kind": "card",
+   "card": 26000052,
+   "name": "MiniSparkys",
+   "x": 7499,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 820,
+   "tick": 841,
+   "kind": "card",
+   "card": 26000048,
+   "name": "DarkWitch",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 860,
+   "tick": 881,
+   "kind": "card",
+   "card": 26000046,
+   "name": "Assassin",
+   "x": 499,
+   "y": 7500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 975,
+   "tick": 996,
+   "kind": "card",
+   "card": 28000001,
+   "name": "Arrows",
+   "x": 3500,
+   "y": 12500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1020,
+   "tick": 1041,
+   "kind": "card",
+   "card": 26000012,
+   "name": "SkeletonArmy",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1115,
+   "tick": 1136,
+   "kind": "card",
+   "card": 26000083,
+   "name": "WitchMother",
+   "x": 7499,
+   "y": 5500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1250,
+   "tick": 1271,
+   "kind": "card",
+   "card": 28000007,
+   "name": "Lightning",
+   "x": 5500,
+   "y": 7500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1340,
+   "tick": 1361,
+   "kind": "card",
+   "card": 26000035,
+   "name": "RageBarbarian",
+   "x": 6499,
+   "y": 1500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1455,
+   "tick": 1476,
+   "kind": "card",
+   "card": 26000036,
+   "name": "BattleRam",
+   "x": 14500,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1500,
+   "tick": 1521,
+   "kind": "card",
+   "card": 26000069,
+   "name": "SkeletonKing",
+   "x": 14500,
+   "y": 20499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1590,
+   "tick": 1611,
+   "kind": "card",
+   "card": 26000046,
+   "name": "Assassin",
+   "x": 2499,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1755,
+   "tick": 1776,
+   "kind": "card",
+   "card": 26000067,
+   "name": "ElixirGolem",
+   "x": 8499,
+   "y": 11499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1815,
+   "tick": 1836,
+   "kind": "card",
+   "card": 26000052,
+   "name": "MiniSparkys",
+   "x": 10500,
+   "y": 5500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1860,
+   "tick": 1881,
+   "kind": "card",
+   "card": 26000048,
+   "name": "DarkWitch",
+   "x": 8499,
+   "y": 11499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1935,
+   "tick": 1956,
+   "kind": "card",
+   "card": 28000001,
+   "name": "Arrows",
+   "x": 11500,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1990,
+   "tick": 2011,
+   "kind": "ability",
+   "champion": "SkeletonKing"
+  },
+  {
+   "owner": 0,
+   "given": 2085,
+   "tick": 2106,
+   "kind": "card",
+   "card": 26000083,
+   "name": "WitchMother",
+   "x": 16500,
+   "y": 1500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2135,
+   "tick": 2156,
+   "kind": "card",
+   "card": 26000012,
+   "name": "SkeletonArmy",
+   "x": 8499,
+   "y": 11499,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 2210,
+   "tick": 2231,
+   "kind": "card",
+   "card": 26000035,
+   "name": "RageBarbarian",
+   "x": 9500,
+   "y": 6500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2390,
+   "tick": 2411,
+   "kind": "card",
+   "card": 26000046,
+   "name": "Assassin",
+   "x": 8499,
+   "y": 20500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2425,
+   "tick": 2446,
+   "kind": "card",
+   "card": 26000007,
+   "name": "Witch",
+   "x": 8499,
+   "y": 26499,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 1,
+   "given": 2535,
+   "tick": 2556,
+   "kind": "card",
+   "card": 26000069,
+   "name": "SkeletonKing",
+   "x": 14500,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2595,
+   "tick": 2616,
+   "kind": "card",
+   "card": 26000034,
+   "name": "Bowler",
+   "x": 10500,
+   "y": 6500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 1,
+   "given": 2685,
+   "tick": 2706,
+   "kind": "card",
+   "card": 26000067,
+   "name": "ElixirGolem",
+   "x": 3499,
+   "y": 11499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2715,
+   "tick": 2736,
+   "kind": "card",
+   "card": 26000020,
+   "name": "GiantSkeleton",
+   "x": 5499,
+   "y": 6500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2720,
+   "tick": 2741,
+   "kind": "card",
+   "card": 26000048,
+   "name": "DarkWitch",
+   "x": 499,
+   "y": 11499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2780,
+   "tick": 2801,
+   "kind": "card",
+   "card": 28000001,
+   "name": "Arrows",
+   "x": 4500,
+   "y": 10500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2820,
+   "tick": 2841,
+   "kind": "card",
+   "card": 26000012,
+   "name": "SkeletonArmy",
+   "x": 9500,
+   "y": 11499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2865,
+   "tick": 2886,
+   "kind": "card",
+   "card": 26000035,
+   "name": "RageBarbarian",
+   "x": 5499,
+   "y": 3500,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 2935,
+   "tick": 2956,
+   "kind": "card",
+   "card": 26000046,
+   "name": "Assassin",
+   "x": 8499,
+   "y": 9500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2975,
+   "tick": 2996,
+   "kind": "card",
+   "card": 28000007,
+   "name": "Lightning",
+   "x": 7500,
+   "y": 3500,
+   "form": "BasicForm"
+  }
+ ],
+ "end": 3082,
+ "crowns": [
+  2,
+  3
+ ],
+ "hashes_ok": true,
+ "bad": []
+}

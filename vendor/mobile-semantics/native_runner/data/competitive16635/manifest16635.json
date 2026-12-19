@@ -1,0 +1,43 @@
+{
+ "schema": "flroyale-competitive-staging.v1",
+ "source_release": "nr_16.635.1_release_951fe421",
+ "normal_mode_cards": 123,
+ "fl16_log": {
+  "merged_toml_tables": 3,
+  "damage_fields_normalised": 100,
+  "skipped_resolvers": 0,
+  "damage_fallbacks": 3,
+  "partition": 1
+ },
+ "not_regenerated": [
+  "card_support",
+  "form_evidence",
+  "runtime"
+ ],
+ "files": {
+  "card_specs": {
+   "bytes": 1780687,
+   "sha256": "c4dc494c306caf64dc3d9a4ddf104dd6d4d771eb48e641026537ce2d050071c0",
+   "content_hash": "9ed91315f1a81d5022ac8f24cc2a57f870b08e738ec88e7b6bf8b354a8dc1394"
+  },
+  "card_logic": {
+   "bytes": 11297524,
+   "sha256": "1b4b65aea64fccac80652b652e6cf4832b3a08023cbf6d2b95590d09ceeee234",
+   "content_hash": "5006646acd44a88826519a2f1092c7771f4fd960dba867e60f716fb963af53c8"
+  },
+  "effects": {
+   "bytes": 506250,
+   "sha256": "f89a68d05ca8875efa50d201f0baf6ed2c6556354a4a59755a7f2e1bffbbe093",
+   "content_hash": "c91471cee7612365299473df04f9201644a33a0465a9986bbc7296d4087b977e"
+  },
+  "projectiles": {
+   "bytes": 236677,
+   "sha256": "00949bb7b889c164642e70a2845c61eedbb8eb3968451ebbf0b77b1ee6b31006",
+   "content_hash": "7e51b6c1b255a334f3a332ea437e6c67f635818797b5e0342ffe32e642470e2b"
+  },
+  "model_catalogs": {
+   "bytes": 15575675,
+   "sha256": "c26b6c07a3457bde09dd7671935db964a23b80c54bbf48de5b36f8e5c63fcc03"
+  }
+ }
+}

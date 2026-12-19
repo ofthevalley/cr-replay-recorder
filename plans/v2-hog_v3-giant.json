@@ -1,0 +1,465 @@
+{
+ "slug": "v2-hog_v3-giant",
+ "game": "golemsmash-v3@20~golemsmash-v2@4#b24t9_0/g1",
+ "run": "eval2",
+ "seed": 1844276646,
+ "sides": [
+  {
+   "bot": "golemsmash-v2",
+   "name": "GolemSmash v2",
+   "deck": "Hog Rider",
+   "cards": [
+    27000000,
+    26000010,
+    26000014,
+    28000000,
+    26000021,
+    26000038,
+    26000030,
+    28000011
+   ],
+   "rows": [
+    "Cannon",
+    "Skeletons",
+    "Musketeer",
+    "Fireball",
+    "HogRider",
+    "IceGolemite",
+    "IceSpirits",
+    "Log"
+   ],
+   "forms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    26000021,
+    27000000,
+    26000038,
+    28000011
+   ],
+   "queue": [
+    26000010,
+    26000030,
+    26000014,
+    28000000
+   ]
+  },
+  {
+   "bot": "golemsmash-v3",
+   "name": "GolemSmash v3",
+   "deck": "Giant",
+   "cards": [
+    26000007,
+    26000043,
+    26000003,
+    26000018,
+    27000007,
+    28000001,
+    28000002,
+    28000016
+   ],
+   "rows": [
+    "Witch",
+    "AngryBarbarians",
+    "Giant",
+    "MiniPekka",
+    "Elixir Collector",
+    "Arrows",
+    "Rage",
+    "Heal"
+   ],
+   "forms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    28000002,
+    28000016,
+    26000003,
+    26000007
+   ],
+   "queue": [
+    27000007,
+    28000001,
+    26000043,
+    26000018
+   ]
+  }
+ ],
+ "plays": [
+  {
+   "owner": 1,
+   "given": 160,
+   "tick": 181,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 9500,
+   "y": 31499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 165,
+   "tick": 186,
+   "kind": "card",
+   "card": 26000021,
+   "name": "HogRider",
+   "x": 16500,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 210,
+   "tick": 231,
+   "kind": "card",
+   "card": 26000007,
+   "name": "Witch",
+   "x": 17500,
+   "y": 26499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 405,
+   "tick": 426,
+   "kind": "card",
+   "card": 27000000,
+   "name": "Cannon",
+   "x": 9500,
+   "y": 9500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 530,
+   "tick": 551,
+   "kind": "card",
+   "card": 27000007,
+   "name": "Elixir Collector",
+   "x": 1500,
+   "y": 29500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 600,
+   "tick": 621,
+   "kind": "card",
+   "card": 26000038,
+   "name": "IceGolemite",
+   "x": 3499,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 630,
+   "tick": 651,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 3499,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 665,
+   "tick": 686,
+   "kind": "card",
+   "card": 26000030,
+   "name": "IceSpirits",
+   "x": 3499,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 695,
+   "tick": 716,
+   "kind": "card",
+   "card": 26000021,
+   "name": "HogRider",
+   "x": 1499,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 740,
+   "tick": 761,
+   "kind": "card",
+   "card": 26000043,
+   "name": "AngryBarbarians",
+   "x": 1499,
+   "y": 24499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 780,
+   "tick": 801,
+   "kind": "card",
+   "card": 28000000,
+   "name": "Fireball",
+   "x": 1500,
+   "y": 26500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 920,
+   "tick": 941,
+   "kind": "card",
+   "card": 26000003,
+   "name": "Giant",
+   "x": 3499,
+   "y": 17499,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 0,
+   "given": 965,
+   "tick": 986,
+   "kind": "card",
+   "card": 26000014,
+   "name": "Musketeer",
+   "x": 499,
+   "y": 8500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 0,
+   "given": 1015,
+   "tick": 1036,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 8499,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1115,
+   "tick": 1136,
+   "kind": "card",
+   "card": 26000030,
+   "name": "IceSpirits",
+   "x": 7499,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1130,
+   "tick": 1151,
+   "kind": "card",
+   "card": 26000018,
+   "name": "MiniPekka",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1180,
+   "tick": 1201,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1185,
+   "tick": 1206,
+   "kind": "card",
+   "card": 28000011,
+   "name": "Log",
+   "x": 3500,
+   "y": 7500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1295,
+   "tick": 1316,
+   "kind": "card",
+   "card": 26000038,
+   "name": "IceGolemite",
+   "x": 2499,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1540,
+   "tick": 1561,
+   "kind": "card",
+   "card": 26000021,
+   "name": "HogRider",
+   "x": 1499,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1575,
+   "tick": 1596,
+   "kind": "card",
+   "card": 26000007,
+   "name": "Witch",
+   "x": 2499,
+   "y": 23499,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 1,
+   "given": 1805,
+   "tick": 1826,
+   "kind": "card",
+   "card": 26000043,
+   "name": "AngryBarbarians",
+   "x": 8499,
+   "y": 11499,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 1830,
+   "tick": 1851,
+   "kind": "card",
+   "card": 27000000,
+   "name": "Cannon",
+   "x": 11500,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1845,
+   "tick": 1866,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 10500,
+   "y": 7500,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 1860,
+   "tick": 1881,
+   "kind": "card",
+   "card": 26000030,
+   "name": "IceSpirits",
+   "x": 10500,
+   "y": 6500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1880,
+   "tick": 1901,
+   "kind": "card",
+   "card": 28000002,
+   "name": "Rage",
+   "x": 11500,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1915,
+   "tick": 1936,
+   "kind": "card",
+   "card": 26000038,
+   "name": "IceGolemite",
+   "x": 9500,
+   "y": 7500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2025,
+   "tick": 2046,
+   "kind": "card",
+   "card": 26000018,
+   "name": "MiniPekka",
+   "x": 8499,
+   "y": 11499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2025,
+   "tick": 2046,
+   "kind": "card",
+   "card": 28000011,
+   "name": "Log",
+   "x": 13500,
+   "y": 7500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2085,
+   "tick": 2106,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 8499,
+   "y": 11499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2195,
+   "tick": 2216,
+   "kind": "card",
+   "card": 27000000,
+   "name": "Cannon",
+   "x": 9500,
+   "y": 6500,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 2255,
+   "tick": 2276,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 10500,
+   "y": 5500,
+   "form": "BasicForm"
+  }
+ ],
+ "end": 2463,
+ "crowns": [
+  0,
+  3
+ ],
+ "hashes_ok": true,
+ "bad": []
+}

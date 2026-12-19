@@ -1,0 +1,714 @@
+{
+ "slug": "crrl-drill_v1-3m",
+ "game": "crrl-ppo-724m@9~golemsmash@18#b4t121_0/g0",
+ "run": "eval1",
+ "seed": 131809246,
+ "sides": [
+  {
+   "bot": "crrl-ppo-724m",
+   "name": "cr-rl PPO",
+   "deck": "Goblin Drill",
+   "cards": [
+    27000013,
+    28000017,
+    26000000,
+    26000031,
+    26000095,
+    28000009,
+    26000010,
+    27000006
+   ],
+   "rows": [
+    "GoblinDrill",
+    "Snowball",
+    "Knight",
+    "FireSpirits",
+    "GoblinDemolisher",
+    "Poison",
+    "Skeletons",
+    "Tesla"
+   ],
+   "forms": [
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    28000017,
+    28000009,
+    26000010,
+    27000006
+   ],
+   "queue": [
+    26000000,
+    26000031,
+    27000013,
+    26000095
+   ]
+  },
+  {
+   "bot": "golemsmash",
+   "name": "GolemSmash",
+   "deck": "Three Musketeers",
+   "cards": [
+    26000000,
+    26000043,
+    26000001,
+    26000028,
+    26000077,
+    27000007,
+    28000002,
+    28000016
+   ],
+   "rows": [
+    "Knight",
+    "AngryBarbarians",
+    "Archer",
+    "ThreeMusketeers",
+    "Monk",
+    "Elixir Collector",
+    "Rage",
+    "Heal"
+   ],
+   "forms": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tower": 159000000,
+   "hand": [
+    28000002,
+    28000016,
+    26000077,
+    26000028
+   ],
+   "queue": [
+    26000001,
+    26000000,
+    26000043,
+    27000007
+   ]
+  }
+ ],
+ "plays": [
+  {
+   "owner": 1,
+   "given": 165,
+   "tick": 186,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 8499,
+   "y": 31499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 180,
+   "tick": 201,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 9500,
+   "y": 500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 265,
+   "tick": 286,
+   "kind": "card",
+   "card": 26000001,
+   "name": "Archer",
+   "x": 9500,
+   "y": 31499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 275,
+   "tick": 296,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 9500,
+   "y": 500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 1,
+   "given": 425,
+   "tick": 446,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 9500,
+   "y": 31499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 445,
+   "tick": 466,
+   "kind": "card",
+   "card": 27000006,
+   "name": "Tesla",
+   "x": 9000,
+   "y": 11000,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 590,
+   "tick": 611,
+   "kind": "card",
+   "card": 26000028,
+   "name": "ThreeMusketeers",
+   "x": 9500,
+   "y": 31499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 645,
+   "tick": 666,
+   "kind": "card",
+   "card": 28000009,
+   "name": "Poison",
+   "x": 13500,
+   "y": 25500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 865,
+   "tick": 886,
+   "kind": "card",
+   "card": 26000095,
+   "name": "GoblinDemolisher",
+   "x": 8499,
+   "y": 7500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 915,
+   "tick": 936,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 3499,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 945,
+   "tick": 966,
+   "kind": "card",
+   "card": 26000031,
+   "name": "FireSpirits",
+   "x": 9500,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1110,
+   "tick": 1131,
+   "kind": "card",
+   "card": 27000007,
+   "name": "Elixir Collector",
+   "x": 12500,
+   "y": 29500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1195,
+   "tick": 1216,
+   "kind": "card",
+   "card": 27000013,
+   "name": "GoblinDrill",
+   "x": 3000,
+   "y": 23000,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1255,
+   "tick": 1276,
+   "kind": "card",
+   "card": 26000043,
+   "name": "AngryBarbarians",
+   "x": 3499,
+   "y": 23499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1465,
+   "tick": 1486,
+   "kind": "card",
+   "card": 27000006,
+   "name": "Tesla",
+   "x": 9000,
+   "y": 10000,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1480,
+   "tick": 1501,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1685,
+   "tick": 1706,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 9500,
+   "y": 500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 1,
+   "given": 1750,
+   "tick": 1771,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 9500,
+   "y": 31499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1815,
+   "tick": 1836,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 17500,
+   "y": 1500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1900,
+   "tick": 1921,
+   "kind": "card",
+   "card": 26000031,
+   "name": "FireSpirits",
+   "x": 17500,
+   "y": 6500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 1905,
+   "tick": 1926,
+   "kind": "card",
+   "card": 26000001,
+   "name": "Archer",
+   "x": 17500,
+   "y": 30499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 1930,
+   "tick": 1951,
+   "kind": "card",
+   "card": 28000009,
+   "name": "Poison",
+   "x": 15500,
+   "y": 25500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2050,
+   "tick": 2071,
+   "kind": "card",
+   "card": 27000007,
+   "name": "Elixir Collector",
+   "x": 1500,
+   "y": 29500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2200,
+   "tick": 2221,
+   "kind": "card",
+   "card": 27000013,
+   "name": "GoblinDrill",
+   "x": 14000,
+   "y": 23000,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2265,
+   "tick": 2286,
+   "kind": "card",
+   "card": 26000043,
+   "name": "AngryBarbarians",
+   "x": 14500,
+   "y": 27499,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 0,
+   "given": 2410,
+   "tick": 2431,
+   "kind": "card",
+   "card": 26000095,
+   "name": "GoblinDemolisher",
+   "x": 9500,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2420,
+   "tick": 2441,
+   "kind": "card",
+   "card": 26000077,
+   "name": "Monk",
+   "x": 14500,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2465,
+   "tick": 2486,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 9500,
+   "y": 14500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2475,
+   "tick": 2496,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 11500,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2490,
+   "tick": 2511,
+   "kind": "ability",
+   "champion": "Monk"
+  },
+  {
+   "owner": 0,
+   "given": 2495,
+   "tick": 2516,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 9500,
+   "y": 13500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 0,
+   "given": 2530,
+   "tick": 2551,
+   "kind": "card",
+   "card": 28000017,
+   "name": "Snowball",
+   "x": 12500,
+   "y": 13500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2570,
+   "tick": 2591,
+   "kind": "card",
+   "card": 26000031,
+   "name": "FireSpirits",
+   "x": 8499,
+   "y": 10500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2600,
+   "tick": 2621,
+   "kind": "card",
+   "card": 26000095,
+   "name": "GoblinDemolisher",
+   "x": 9500,
+   "y": 7500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2655,
+   "tick": 2676,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 9500,
+   "y": 31499,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 1,
+   "given": 2730,
+   "tick": 2751,
+   "kind": "card",
+   "card": 26000028,
+   "name": "ThreeMusketeers",
+   "x": 8499,
+   "y": 26499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2755,
+   "tick": 2776,
+   "kind": "card",
+   "card": 28000009,
+   "name": "Poison",
+   "x": 11500,
+   "y": 23500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2930,
+   "tick": 2951,
+   "kind": "card",
+   "card": 26000043,
+   "name": "AngryBarbarians",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2950,
+   "tick": 2971,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 5499,
+   "y": 7500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 2975,
+   "tick": 2996,
+   "kind": "card",
+   "card": 26000001,
+   "name": "Archer",
+   "x": 9500,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 2985,
+   "tick": 3006,
+   "kind": "card",
+   "card": 27000006,
+   "name": "Tesla",
+   "x": 9000,
+   "y": 10000,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3005,
+   "tick": 3026,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 3499,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 3020,
+   "tick": 3041,
+   "kind": "card",
+   "card": 26000031,
+   "name": "FireSpirits",
+   "x": 6499,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3035,
+   "tick": 3056,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 15500,
+   "y": 17499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 3050,
+   "tick": 3071,
+   "kind": "card",
+   "card": 28000017,
+   "name": "Snowball",
+   "x": 3500,
+   "y": 9500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 3085,
+   "tick": 3106,
+   "kind": "card",
+   "card": 28000009,
+   "name": "Poison",
+   "x": 3500,
+   "y": 11500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3090,
+   "tick": 3111,
+   "kind": "card",
+   "card": 28000002,
+   "name": "Rage",
+   "x": 3500,
+   "y": 9500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 3135,
+   "tick": 3156,
+   "kind": "card",
+   "card": 26000000,
+   "name": "Knight",
+   "x": 13500,
+   "y": 12500,
+   "form": "HeroForm"
+  },
+  {
+   "owner": 0,
+   "given": 3165,
+   "tick": 3186,
+   "kind": "card",
+   "card": 26000010,
+   "name": "Skeletons",
+   "x": 14500,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 3200,
+   "tick": 3221,
+   "kind": "card",
+   "card": 26000031,
+   "name": "FireSpirits",
+   "x": 12500,
+   "y": 8500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3295,
+   "tick": 3316,
+   "kind": "card",
+   "card": 26000028,
+   "name": "ThreeMusketeers",
+   "x": 8499,
+   "y": 11499,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 3295,
+   "tick": 3316,
+   "kind": "card",
+   "card": 26000095,
+   "name": "GoblinDemolisher",
+   "x": 9500,
+   "y": 12500,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 0,
+   "given": 3405,
+   "tick": 3426,
+   "kind": "card",
+   "card": 27000006,
+   "name": "Tesla",
+   "x": 11000,
+   "y": 8000,
+   "form": "BasicForm"
+  },
+  {
+   "owner": 1,
+   "given": 3430,
+   "tick": 3451,
+   "kind": "card",
+   "card": 26000043,
+   "name": "AngryBarbarians",
+   "x": 8499,
+   "y": 11499,
+   "form": "EvoForm"
+  },
+  {
+   "owner": 1,
+   "given": 3475,
+   "tick": 3496,
+   "kind": "card",
+   "card": 28000016,
+   "name": "Heal",
+   "x": 8499,
+   "y": 11499,
+   "form": "BasicForm"
+  }
+ ],
+ "end": 3629,
+ "crowns": [
+  0,
+  3
+ ],
+ "hashes_ok": true,
+ "bad": []
+}
